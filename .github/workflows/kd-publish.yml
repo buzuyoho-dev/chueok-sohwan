@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       day:
-        description: "게시할 날짜 폴더 (비우면 오늘 KST)"
+        description: "게시할 날짜 폴더 (비우면 오늘 KST). stats 입력 시 조회수만 기록"
         required: false
 permissions:
   contents: write
