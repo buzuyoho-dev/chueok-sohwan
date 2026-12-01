@@ -115,7 +115,9 @@ def main():
     ensure_pages(tok)
     stats(tok)
     if not manual:
-        # GitHub 예약 실행은 10시간 가까이 밀리기도 한다: 시간대는 따지지 않고, 게시 하루당 1편만
+        # GitHub 예약 실행은 반나절 넘게 밀리기도 한다: 하루 여러 번 시도하고, 평일 게시 하루당 1편만
+        if datetime.date.fromisoformat(today).weekday() >= 5:
+            print("weekend, skip"); return
         for d in os.listdir(DONE):
             pj = os.path.join(DONE, d, "post.json")
             if os.path.exists(pj) and json.load(open(pj, encoding="utf-8")).get("pub_day") == today:
