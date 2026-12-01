@@ -74,6 +74,20 @@ def ensure_pages(tok):
             print("page created:", r.get("url"))
 
 
+def stats(tok):
+    """블로그 전체 조회수(Blogger 통계)를 korea-decoded/stats.json에 기록한다. 읽기 전용."""
+    try:
+        r = api("GET", "/pageviews?range=7DAYS&range=30DAYS&range=all", tok)
+    except Exception as e:
+        print("stats failed:", e); return
+    counts = {c["timeRange"]: int(c.get("count", 0)) for c in r.get("counts", [])}
+    print("pageviews:", counts)
+    path = os.path.join(ROOT, "stats.json")
+    log = json.load(open(path)) if os.path.exists(path) else {}
+    log[datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")] = counts
+    json.dump(log, open(path, "w"), indent=1, sort_keys=True)
+
+
 def pub_day(now_kst):
     """게시 '하루' 기준: KST 06:00에 하루가 바뀐다(새벽 실행도 전날 저녁 몫으로 친다)."""
     return (now_kst - datetime.timedelta(hours=6)).strftime("%Y-%m-%d")
@@ -83,6 +97,8 @@ def main():
     dry = "--dry-run" in sys.argv
     now = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)
     today = pub_day(now)
+    if "stats" in sys.argv[1:]:
+        stats(token()); return
     manual = next((a for a in sys.argv[1:] if re.match(r"\d{4}-\d{2}-\d{2}$", a)), None)
     used = set(json.load(open(TERMS))) if os.path.exists(TERMS) else set()
     queued = sorted(d for d in os.listdir(QUEUE) if os.path.exists(os.path.join(QUEUE, d, "post.json")))
@@ -97,6 +113,7 @@ def main():
         print("would publish:", day); return
     tok = token()
     ensure_pages(tok)
+    stats(tok)
     if not manual:
         # GitHub 예약 실행은 10시간 가까이 밀리기도 한다: 시간대는 따지지 않고, 게시 하루당 1편만
         for d in os.listdir(DONE):
