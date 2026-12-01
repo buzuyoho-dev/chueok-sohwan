@@ -1,12 +1,9 @@
 name: korea-decoded-publish
 on:
   schedule:
-    # 목표 22:10 KST. GitHub 예약이 수 시간씩 밀리므로 여러 번 시도하고,
-    # 스크립트가 게시 하루(06:00 KST 기준)당 1편만 올린다.
-    - cron: "10 13 * * 1-5"
-    - cron: "10 15 * * 1-5"
-    - cron: "10 17 * * 1-5"
-    - cron: "10 19 * * 1-5"
+    # 목표는 평일 저녁(KST). GitHub 예약이 반나절 넘게 밀리기도 해서 3시간마다 시도하고,
+    # 스크립트가 평일 게시 하루(06:00 KST 기준)당 1편만 올린다.
+    - cron: "10 */3 * * *"
   workflow_dispatch:
     inputs:
       day:
