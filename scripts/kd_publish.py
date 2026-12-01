@@ -113,7 +113,6 @@ def main():
         print("would publish:", day); return
     tok = token()
     ensure_pages(tok)
-    stats(tok)
     if not manual:
         # GitHub 예약 실행은 반나절 넘게 밀리기도 한다: 하루 여러 번 시도하고, 평일 게시 하루당 1편만
         if datetime.date.fromisoformat(today).weekday() >= 5:
@@ -139,6 +138,7 @@ def main():
     while os.path.exists(dest):
         dest, n = os.path.join(DONE, f"{pub}-{n}"), n + 1
     shutil.move(os.path.join(QUEUE, day), dest)
+    stats(tok)
 
 
 if __name__ == "__main__":
