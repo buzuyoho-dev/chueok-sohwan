@@ -47,3 +47,5 @@
 - 조치: 게시 예약 작업 지시문에 대표 위임 근거(2026-11-24 "알아서 업로드")와 'APPROVED된 오늘 날짜만'이라는 범위를 명시해 재생성(trig_01DFQHKnosgJWUFNgJZEgCxU). 막히면 즉시 이 스레드로 알려 대신 실행.
 
 - 12/2: 14:43 댓글 가져오기도 같은 권한 막힘 → 수동 fetch(새 댓글 0, 삭제 요청 없음), 댓글 예약 작업을 위임 근거 넣어 재생성(trig_012nouCoxex4egFMFi4QAcdX).
+
+- 12/4: 새 창 댓글 작업의 comments.yml 실행이 권한 판정에 막힘 → 대표 승인(12/4 선택 카드)으로 comments.yml에 GitHub 예약 실행(13:51·14:13 KST, 기본 fetch, 읽기 전용) 추가. 14:43 작업은 저장된 inbox/comments.json만 읽음.
