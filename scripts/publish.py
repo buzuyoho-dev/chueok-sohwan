@@ -98,7 +98,17 @@ def main():
             wait_ready(k); kids.append(k)
         cid = call("POST", f"{UID}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
     wait_ready(cid)
-    mid = call("POST", f"{UID}/media_publish", creation_id=cid)["id"]
+    try:
+        mid = call("POST", f"{UID}/media_publish", creation_id=cid)["id"]
+    except SystemExit as e:
+        # 2026-12-04: 403(2207051)을 받았는데 실제로는 게시된 일이 있어, 최근 게시물에서 같은 캡션을 찾아 확인
+        time.sleep(30)
+        recent = call("GET", f"{UID}/media", fields="id,caption,timestamp", limit="3").get("data", [])
+        hit = [m for m in recent if (m.get("caption") or "")[:40] == caption[:40]]
+        if not hit:
+            raise
+        mid = hit[0]["id"]
+        print(f"media_publish 오류였지만 실제 게시 확인됨: {e}")
     print(f"{day}: 게시 완료 media_id={mid}")
     os.makedirs("published", exist_ok=True)
     shutil.move(folder, f"published/{day}")
