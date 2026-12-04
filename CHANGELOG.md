@@ -49,3 +49,5 @@
 - 12/2: 14:43 댓글 가져오기도 같은 권한 막힘 → 수동 fetch(새 댓글 0, 삭제 요청 없음), 댓글 예약 작업을 위임 근거 넣어 재생성(trig_012nouCoxex4egFMFi4QAcdX).
 
 - 12/4: 새 창 댓글 작업의 comments.yml 실행이 권한 판정에 막힘 → 대표 승인(12/4 선택 카드)으로 comments.yml에 GitHub 예약 실행(13:51·14:13 KST, 기본 fetch, 읽기 전용) 추가. 14:43 작업은 저장된 inbox/comments.json만 읽음.
+
+- 12/4: publish.yml이 media_publish에서 403(Application request limit reached, 2207051)으로 실패 처리됐지만 실제로는 20:29 KST에 게시됨(댓글 fetch로 확인, media 18131027326929762). 재실행하지 않고 queue→published 수동 이동. 원인 추정: 12/3 밤 GitHub 예약 실행이 5번 몰려 API 호출이 많았음(시간대 밖이라 게시는 안 함). 대책: publish.py가 403/2207051을 받으면 최근 게시물에 같은 캡션이 있는지 확인 후 성공 처리하도록 개선 예정.
