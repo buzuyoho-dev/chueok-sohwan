@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Korea Decoded 자동 게시: 오늘(KST) 날짜 폴더의 글을 품질 검사 후 Blogger에 올린다.
+"""Korea Decoded 자동 게시: 대기열 글을 품질 검사 후 Blogger 예약 게시(날짜 폴더의 22:10 KST)로 넘긴다.
+인자로 날짜를 주면 그 글을 바로 게시한다.
 
 폴더 구조: korea-decoded/queue/YYYY-MM-DD/post.json
   {"term": "jeonse", "title": "...", "labels": [...], "html": "..."}
@@ -102,41 +103,46 @@ def main():
     manual = next((a for a in sys.argv[1:] if re.match(r"\d{4}-\d{2}-\d{2}$", a)), None)
     used = set(json.load(open(TERMS))) if os.path.exists(TERMS) else set()
     queued = sorted(d for d in os.listdir(QUEUE) if os.path.exists(os.path.join(QUEUE, d, "post.json")))
-    # 수동 지정이 없으면: 오늘(게시 하루) 이전 날짜 중 가장 오래된 글 1편 (예약이 밀려 놓친 날도 따라잡음)
-    day = manual or next((d for d in queued if d <= today), None)
+    day = manual
     bad = False
     for d in queued:
         errs = check(json.load(open(os.path.join(QUEUE, d, "post.json"), encoding="utf-8")), used)
         print(d, "OK" if not errs else errs)
-        bad |= bool(errs) and d == day
+        bad |= bool(errs) and (manual is None or d == manual)
     if dry:
-        print("would publish:", day); return
+        print("would", "publish now:" if manual else "schedule:", manual or queued); return
     tok = token()
     ensure_pages(tok)
     if not manual:
-        # GitHub 예약 실행은 반나절 넘게 밀리기도 한다: 하루 여러 번 시도하고, 평일 게시 하루당 1편만
-        if datetime.date.fromisoformat(today).weekday() >= 5:
-            print("weekend, skip"); return
-        for d in os.listdir(DONE):
-            pj = os.path.join(DONE, d, "post.json")
-            if os.path.exists(pj) and json.load(open(pj, encoding="utf-8")).get("pub_day") == today:
-                print("already published for", today); return
-    if not day:
-        print("no post for", today); return
+        # GitHub 예약 실행은 하루 넘게 밀리거나 빠진다. 그래서 대기열의 글을 Blogger 자체 예약 게시로
+        # 넘겨 둔다(날짜 폴더 기준 그날 22:10 KST). 이미 지난 날짜 글은 바로 게시.
+        if bad:
+            sys.exit("quality check failed; not scheduling")
+        for d in queued:
+            publish(tok, d, used, schedule=True)
+        return
     if bad:
         sys.exit("quality check failed; not publishing")
+    publish(tok, manual, used, schedule=False)
+
+
+def publish(tok, day, used, schedule):
     pj = os.path.join(QUEUE, day, "post.json")
     post = json.load(open(pj, encoding="utf-8"))
-    r = api("POST", "/posts/", tok, {"title": post["title"], "content": post["html"], "labels": post.get("labels", [])})
-    print("published:", r.get("url"))
+    body = {"title": post["title"], "content": post["html"], "labels": post.get("labels", [])}
+    when = datetime.datetime.fromisoformat(f"{day}T22:10:00+09:00")
+    if schedule and when > datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=10):
+        body["published"] = when.isoformat()
+    r = api("POST", "/posts/", tok, body)
+    print("scheduled:" if "published" in body else "published:", day, r.get("status"), r.get("published"), r.get("url"))
     used.add(post["term"].lower())
     json.dump(sorted(used), open(TERMS, "w"), indent=1)
-    pub = manual or today  # 수동 게시는 지정한 날짜 몫으로 기록
-    post["url"], post["pub_day"] = r.get("url"), pub
+    post["url"], post["pub_day"], post["post_id"] = r.get("url"), day, r.get("id")
+    post["published_at"] = r.get("published")
     json.dump(post, open(pj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    dest, n = os.path.join(DONE, pub), 2
+    dest, n = os.path.join(DONE, day), 2
     while os.path.exists(dest):
-        dest, n = os.path.join(DONE, f"{pub}-{n}"), n + 1
+        dest, n = os.path.join(DONE, f"{day}-{n}"), n + 1
     shutil.move(os.path.join(QUEUE, day), dest)
     stats(tok)
 
