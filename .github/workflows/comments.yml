@@ -1,6 +1,8 @@
 name: 댓글 관리
 on:
   schedule:
+    - cron: "37 15 * * *"  # 00:37 KST (GitHub 예약이 9시간씩 늦어도 14:43 전에 하루치가 들어오게)
+    - cron: "47 21 * * *"  # 06:47 KST
     - cron: "51 4 * * *"   # 13:51 KST 댓글 가져오기(대표 승인 2026-12-04)
     - cron: "13 5 * * *"   # 14:13 KST 예비
   workflow_dispatch:
