@@ -27,8 +27,8 @@ def call(method, path, **params):
         raise SystemExit(f"API 오류 {e.code} {path}: {body}")
 
 
-def wait_ready(cid):
-    for _ in range(36):
+def wait_ready(cid, tries=36):
+    for _ in range(tries):
         st = call("GET", cid, fields="status_code").get("status_code")
         if st == "FINISHED":
             return
@@ -86,18 +86,35 @@ def main():
     repo = os.environ["GITHUB_REPOSITORY"]; branch = os.environ.get("BRANCH", "main")
     urls = [f"https://raw.githubusercontent.com/{repo}/{branch}/{urllib.parse.quote(p)}" for p in imgs]
     check_urls(urls)
+    reel = f"{folder}/reel.mp4"
+    reel_url = f"https://raw.githubusercontent.com/{repo}/{branch}/{urllib.parse.quote(reel)}" if os.path.exists(reel) else None
+    if reel_url:
+        # 2026-12-03 릴스 시험: reel.mp4가 있으면 같은 카드로 만든 세로 영상을 릴스로 올리고, 안 되면 카드 게시로 돌아간다.
+        with urllib.request.urlopen(urllib.request.Request(reel_url, method="HEAD"), timeout=30) as r:
+            print("릴스 영상 주소 접속:", r.status, r.headers.get("Content-Type"), r.headers.get("Content-Length"))
     if dry:
-        print(json.dumps({"day": day, "images": urls, "caption": caption}, ensure_ascii=False, indent=1))
+        print(json.dumps({"day": day, "images": urls, "reel": reel_url, "caption": caption}, ensure_ascii=False, indent=1))
         print("시험 실행 성공: 실제 게시는 하지 않았습니다."); return
-    if len(urls) == 1:
+    cid = None
+    if reel_url:
+        try:
+            cid = call("POST", f"{UID}/media", media_type="REELS", video_url=reel_url, caption=caption, share_to_feed="true")["id"]
+            wait_ready(cid, tries=60)
+            print("릴스 컨테이너 준비 완료")
+        except SystemExit as e:
+            print("릴스 실패, 카드 게시로 전환:", e); cid = None
+    if cid:
+        pass
+    elif len(urls) == 1:
         cid = call("POST", f"{UID}/media", image_url=urls[0], caption=caption)["id"]
+        wait_ready(cid)
     else:
         kids = []
         for u in urls:
             k = call("POST", f"{UID}/media", image_url=u, is_carousel_item="true")["id"]
             wait_ready(k); kids.append(k)
         cid = call("POST", f"{UID}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
-    wait_ready(cid)
+        wait_ready(cid)
     try:
         mid = call("POST", f"{UID}/media_publish", creation_id=cid)["id"]
     except SystemExit as e:
