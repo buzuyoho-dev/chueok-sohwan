@@ -1,7 +1,15 @@
 {
- "fetched_at": "2026-12-10T18:59+09:00",
+ "fetched_at": "2026-12-11T05:22+09:00",
  "account": "chueok.sohwan",
  "posts": [
+  {
+   "media_id": "17981137587176046",
+   "permalink": "https://www.instagram.com/reel/DgxDBbRBQoO/",
+   "timestamp": "2026-12-10T11:28:57+0000",
+   "likes": 0,
+   "comments": 0,
+   "post": "1998년 7월, 맨발로 물에 들어간 스무 살 ⛳"
+  },
   {
    "media_id": "18132333455490279",
    "permalink": "https://www.instagram.com/p/DgueNnuDu4K/",
@@ -30,7 +38,7 @@
    "media_id": "18074145278787905",
    "permalink": "https://www.instagram.com/p/Dgmv3DFDsvF/",
    "timestamp": "2026-12-06T11:28:44+0000",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "post": "2004년 4월 1일, 서울에서 부산까지 '2시간대' 🚄"
   },
