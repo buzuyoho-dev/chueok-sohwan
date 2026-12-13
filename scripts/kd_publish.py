@@ -81,6 +81,12 @@ def stats(tok):
         r = api("GET", "/pageviews?range=7DAYS&range=30DAYS&range=all", tok)
     except Exception as e:
         print("stats failed:", e); return
+    try:  # 최근 글이 실제로 올라갔는지(LIVE/SCHEDULED) 로그에 남긴다
+        for st in ("live", "scheduled"):
+            for p in api("GET", f"/posts?status={st}&maxResults=8&fetchBodies=false&view=ADMIN", tok).get("items", []):
+                print("post:", st, p.get("published"), p.get("title"))
+    except Exception as e:
+        print("post list failed:", e)
     counts = {c["timeRange"]: int(c.get("count", 0)) for c in r.get("counts", [])}
     print("pageviews:", counts)
     path = os.path.join(ROOT, "stats.json")
@@ -102,7 +108,7 @@ def main():
         stats(token()); return
     manual = next((a for a in sys.argv[1:] if re.match(r"\d{4}-\d{2}-\d{2}$", a)), None)
     used = set(json.load(open(TERMS))) if os.path.exists(TERMS) else set()
-    queued = sorted(d for d in os.listdir(QUEUE) if os.path.exists(os.path.join(QUEUE, d, "post.json")))
+    queued = sorted(d for d in (os.listdir(QUEUE) if os.path.isdir(QUEUE) else []) if os.path.exists(os.path.join(QUEUE, d, "post.json")))
     day = manual
     bad = False
     for d in queued:
