@@ -9,6 +9,13 @@ BAN = re.compile(r"댓글\s*(로|을|에|남|달|적)|댓글 👇|👇|남겨\s*
 caps = {int(m.group(1)): m.group(2).strip() for m in re.finditer(r"^## (\d+)일차[^\n]*\n(.*?)(?=^## |\Z)", text, re.S | re.M)}
 bad = {n: BAN.search(c).group(0) for n, c in caps.items() if BAN.search(c)}
 if bad: raise SystemExit(f"댓글 유도 문구 발견(대표 규칙 위반): {bad}")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import photo_check
+groups = {}
+for f in glob.glob(f"{src}/day*_*.jpg"):
+    m = re.match(r"day(\d+)_.*_(\d+)\.jpg", os.path.basename(f)); groups.setdefault(int(m.group(1)), []).append((int(m.group(2)), f))
+nophoto = {n: photo_check.text_only_cards([f for _, f in sorted(v)]) for n, v in groups.items()}
+nophoto = {n: v for n, v in nophoto.items() if v}
+if nophoto: raise SystemExit(f"사진 없는 글 카드 발견(대표 규칙 2026-12-16, 마지막 질문 카드만 예외): {{일차: [장 번호]}} {nophoto}")
 for f in glob.glob(f"{src}/day*_*.jpg"):
     m = re.match(r"day(\d+)_.*_(\d+)\.jpg", os.path.basename(f)); n, i = int(m.group(1)), int(m.group(2))
     day = (d0 + datetime.timedelta(days=n - 1)).isoformat(); out = f"queue/{day}"

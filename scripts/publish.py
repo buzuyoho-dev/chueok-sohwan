@@ -83,6 +83,10 @@ def main():
     caption = open(f"{folder}/caption.txt", encoding="utf-8").read().strip()
     if not 1 <= len(imgs) <= 10:
         raise SystemExit(f"이미지 수 {len(imgs)}개: 1~10개여야 함")
+    import photo_check  # 대표 규칙(2026-12-16): 글만 있는 카드가 섞인 게시물은 올리지 않는다
+    bad = photo_check.text_only_cards(imgs)
+    if bad:
+        raise SystemExit(f"{day}: 사진 없는 글 카드 {bad}번 장이 있어 게시하지 않음(대표 규칙). 사진을 넣어 다시 만들 것.")
     repo = os.environ["GITHUB_REPOSITORY"]; branch = os.environ.get("BRANCH", "main")
     urls = [f"https://raw.githubusercontent.com/{repo}/{branch}/{urllib.parse.quote(p)}" for p in imgs]
     check_urls(urls)
