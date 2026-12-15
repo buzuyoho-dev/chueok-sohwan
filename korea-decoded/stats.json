@@ -43,5 +43,10 @@
   "ALL_TIME": 36,
   "SEVEN_DAYS": 1,
   "THIRTY_DAYS": 36
+ },
+ "2026-12-15T19:26Z": {
+  "ALL_TIME": 42,
+  "SEVEN_DAYS": 6,
+  "THIRTY_DAYS": 42
  }
 }
