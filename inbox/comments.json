@@ -1,7 +1,15 @@
 {
- "fetched_at": "2026-12-25T10:54+09:00",
+ "fetched_at": "2026-12-25T20:50+09:00",
  "account": "chueok.sohwan",
  "posts": [
+  {
+   "media_id": "18103150625450747",
+   "permalink": "https://www.instagram.com/p/DhXq_dJEdSL/",
+   "timestamp": "2026-12-25T11:29:03+0000",
+   "likes": 0,
+   "comments": 0,
+   "post": "1993년, 소리꾼 이야기에 극장 앞 줄이 섰다 🎬"
+  },
   {
    "media_id": "18139851427847063",
    "permalink": "https://www.instagram.com/p/DhVGOmsoCI5/",
@@ -233,14 +241,6 @@
    "likes": 3,
    "comments": 0,
    "post": "2000년대에 개봉해 관객 1,000만 명을 넘은 영화, 딱 6편 🎬"
-  },
-  {
-   "media_id": "18140081167782455",
-   "permalink": "https://www.instagram.com/p/DgF5v6lmKmk/",
-   "timestamp": "2026-11-23T17:20:18+0000",
-   "likes": 3,
-   "comments": 0,
-   "post": "20년 전 그해, 우리는 뭘 사고 뭘 봤을까? 🛍️"
   }
  ],
  "pending": [],
