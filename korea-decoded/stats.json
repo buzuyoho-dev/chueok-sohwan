@@ -58,5 +58,10 @@
   "ALL_TIME": 64,
   "SEVEN_DAYS": 28,
   "THIRTY_DAYS": 64
+ },
+ "2026-12-27T05:49Z": {
+  "ALL_TIME": 66,
+  "SEVEN_DAYS": 1,
+  "THIRTY_DAYS": 42
  }
 }
