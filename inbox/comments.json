@@ -1,7 +1,15 @@
 {
- "fetched_at": "2026-12-29T13:01+09:00",
+ "fetched_at": "2026-12-29T22:10+09:00",
  "account": "chueok.sohwan",
  "posts": [
+  {
+   "media_id": "18070343501800208",
+   "permalink": "https://www.instagram.com/p/Dhh-PjSjxU1/",
+   "timestamp": "2026-12-29T11:29:41+0000",
+   "likes": 0,
+   "comments": 0,
+   "post": "2005년 10월 1일, 청계천이 다시 흘렀다 🌊"
+  },
   {
    "media_id": "18103150625450747",
    "permalink": "https://www.instagram.com/p/DhXq_dJEdSL/",
@@ -233,14 +241,6 @@
    "likes": 3,
    "comments": 0,
    "post": "2002년 6월, 대한민국 7경기 ⚽"
-  },
-  {
-   "media_id": "18127542751930633",
-   "permalink": "https://www.instagram.com/p/DgI6zi9lz_R/",
-   "timestamp": "2026-11-24T21:27:15+0000",
-   "likes": 3,
-   "comments": 0,
-   "post": "2000년대에 개봉해 관객 1,000만 명을 넘은 영화, 딱 6편 🎬"
   }
  ],
  "pending": [],
