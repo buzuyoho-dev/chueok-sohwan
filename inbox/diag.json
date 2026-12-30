@@ -1,43 +1,278 @@
 {
- "at": "2026-11-26T07:19+09:00",
+ "at": "2026-12-30T14:58+09:00",
  "account": {
   "id": "17841423870267443",
   "biography": "우리는 그때 뭘 했을까? 메일 하나씩 꺼내보는 그 시절 이야기!",
-  "followers_count": 0,
-  "follows_count": 0,
-  "media_count": 2,
+  "followers_count": 5,
+  "follows_count": 12,
+  "media_count": 32,
   "name": "추억소환소",
-  "profile_picture_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t51.82787-15/928337851_18124807708795676_1531156452213989302_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=MQEJpJR3TIEQ7kNvwFROJIO&_nc_oc=AdqzH1e8UXH2T-pbzH9i8z_SyZfOBFMQ5ALOwEflosZazLjNvbeoDPOWorLbcSFBFBk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=NTx1jmhYIe-jqW3ZPIRNlw&oh=00_AQTSsJUFhL_52kOFTYL8ZM6YR2Dhn9NwFVPfEqYUFIy1OQ&oe=6B0D429E",
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/928337851_18124807708795676_1531156452213989302_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=B9hlZqOWA1QQ7kNvwF2rIvt&_nc_oc=AdoHBn5mC4aX2yA-4Caxti_V-6zL_GDZeXca6ehgWvhhSwcixUXU7cZ769eCLgb4ygE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=btqr9FKIQdKtezqjLQYI5w&oh=00_AQah59gMtER7pjPSLqGCfZkaB6J7z3SXVP5KMDl1DnC5Eg&oe=6B3A861E",
   "username": "chueok.sohwan"
  },
  "account_insights_day": {
-  "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Asbm7rrTPOng2T7gHPz8tZm\"}}"
+  "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A56jEZuykgqwUfNDzKnDfHo\"}}"
  },
  "media": [
   {
-   "id": "18127542751930633",
-   "caption": "2000년대에 개봉해 관객 1,000만 명을 넘은 영화, 딱 6편 🎬",
+   "id": "18070343501800208",
+   "caption": "2005년 10월 1일, 청계천이 다시 흘렀다 🌊",
    "comments_count": 0,
    "like_count": 0,
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/DgI6zi9lz_R/",
-   "timestamp": "2026-11-24T21:27:15+0000",
+   "permalink": "https://www.instagram.com/p/Dhh-PjSjxU1/",
+   "timestamp": "2026-12-29T11:29:41+0000",
    "insights": {
-    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Akn-xoDCK7OSGQPZE65a-q7\"}}"
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQzIYwOarllK2ExQ4sGJ69y\"}}"
    }
   },
   {
-   "id": "18140081167782455",
-   "caption": "20년 전 그해, 우리는 뭘 사고 뭘 봤을까? 🛍️",
+   "id": "18103150625450747",
+   "caption": "1993년, 소리꾼 이야기에 극장 앞 줄이 섰다 🎬",
    "comments_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "media_product_type": "FEED",
    "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/DgF5v6lmKmk/",
-   "timestamp": "2026-11-23T17:20:18+0000",
+   "permalink": "https://www.instagram.com/p/DhXq_dJEdSL/",
+   "timestamp": "2026-12-25T11:29:03+0000",
    "insights": {
-    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgQzG817mw8_jICaTCa5ciG\"}}"
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ax9uz-9HrbfneHzitDimJUz\"}}"
+   }
+  },
+  {
+   "id": "18139851427847063",
+   "caption": "2010년 3월 18일, 노란 말풍선 💬",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhVGOmsoCI5/",
+   "timestamp": "2026-12-24T11:29:15+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1O_OTGmCRWtypKkX45YKEa\"}}"
+   }
+  },
+  {
+   "id": "18137072579511437",
+   "caption": "2000년이 오면 컴퓨터가 1900년으로? 💻",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhShYHdm1ZH/",
+   "timestamp": "2026-12-23T11:28:45+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgbbruIgckT8CSL0N9QVioC\"}}"
+   }
+  },
+  {
+   "id": "18114958756906573",
+   "caption": "1986년 가을, 열일곱 살의 3관왕 🏃‍♀️",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhP8mLQktsD/",
+   "timestamp": "2026-12-22T11:28:52+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Am5i7jm5Zf6J5am-NcF9lYw\"}}"
+   }
+  },
+  {
+   "id": "17978728116177940",
+   "caption": "2009년 11월 28일, 한국에 온 아이폰 📱",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhNXzi6oXYr/",
+   "timestamp": "2026-12-21T11:28:54+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvqemnvFFi6rX0YF3Y9O1m_\"}}"
+   }
+  },
+  {
+   "id": "17912168127673298",
+   "caption": "1998년 4월, PC방의 시대가 열렸다 🖱️",
+   "comments_count": 0,
+   "like_count": 1,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhKzAfZDiVF/",
+   "timestamp": "2026-12-20T11:29:01+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKEHT9FqlEc4Ggzf51rv55u\"}}"
+   }
+  },
+  {
+   "id": "18131144105515586",
+   "caption": "2020년 2월 10일, 오스카에서 4번 불린 이름 🏆",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhFpez5HhOn/",
+   "timestamp": "2026-12-18T11:29:32+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABJ9ZHkCDmxkpP2qR9eSq7K\"}}"
+   }
+  },
+  {
+   "id": "18142385656734788",
+   "caption": "\"오나라 오나라\" 온 나라가 장금이를 봤다 🍚",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhDEpyIDvcU/",
+   "timestamp": "2026-12-17T11:29:09+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ac_VfqbkbKX2Tkur4Ev0Y-h\"}}"
+   }
+  },
+  {
+   "id": "18119740952042162",
+   "caption": "허리춤에서 삐삐삐 울리던 시절 📟",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DhAf03ToCNz/",
+   "timestamp": "2026-12-16T11:28:57+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2fQ4IsFllEmQu4uipeoFAZ\"}}"
+   }
+  },
+  {
+   "id": "18103274762665811",
+   "caption": "1980년 12월 1일, 텔레비전에 색이 입혀졌다 📺",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dg97EkmF1xh/",
+   "timestamp": "2026-12-15T11:29:19+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Av8aIuTN55YtSI5f0JVfo30\"}}"
+   }
+  },
+  {
+   "id": "18146411527614331",
+   "caption": "1992년 3월 23일, \"난 알아요\" 🎤",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dg7WNgSj63H/",
+   "timestamp": "2026-12-14T11:28:39+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGQd1THZGanZGv1QvHDTemn\"}}"
+   }
+  },
+  {
+   "id": "18177093409462174",
+   "caption": "2010년 2월 26일, 228.56 ⛸️",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dg4xcS_msH_/",
+   "timestamp": "2026-12-13T11:28:53+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoCEX30Px7eLrbocRWdafvP\"}}"
+   }
+  },
+  {
+   "id": "18102257261657725",
+   "caption": "1989년 1월 1일, 누구나 해외여행 ✈️",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dg2MpIODhmo/",
+   "timestamp": "2026-12-12T11:28:50+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2YNzEne2qBM61v4X2-1DpA\"}}"
+   }
+  },
+  {
+   "id": "17968963887239367",
+   "caption": "2016년 3월, 사람 vs 인공지능 🤖",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dgzn271F-1T/",
+   "timestamp": "2026-12-11T11:29:00+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7AA1_5EC1RWQk6TxAegwjw\"}}"
+   }
+  },
+  {
+   "id": "17981137587176046",
+   "caption": "1998년 7월, 맨발로 물에 들어간 스무 살 ⛳",
+   "comments_count": 0,
+   "is_shared_to_feed": true,
+   "like_count": 2,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgxDBbRBQoO/",
+   "timestamp": "2026-12-10T11:28:57+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AdS3_7QiicGMhhejcIN4gDR\"}}"
+   }
+  },
+  {
+   "id": "18132333455490279",
+   "caption": "2012년 12월, 유튜브 첫 10억 뷰 🐎",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgueNnuDu4K/",
+   "timestamp": "2026-12-09T11:28:28+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AI9dDGWDteV5-qdNw3ZJo2j\"}}"
+   }
+  },
+  {
+   "id": "18037384634906601",
+   "caption": "1982년 3월 27일, 프로야구가 시작된 날 ⚾",
+   "comments_count": 0,
+   "like_count": 2,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dgr5ib3oC5C/",
+   "timestamp": "2026-12-08T11:29:29+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AM3TRBH0Hbec5xql4FCER6v\"}}"
+   }
+  },
+  {
+   "id": "18124982776966959",
+   "caption": "2018년 겨울, 평창에서 메달 17개 ⛷️",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgpUpXikdxd/",
+   "timestamp": "2026-12-07T11:28:45+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWbYK2lkRFRxfnlAy4ioxQ7\"}}"
+   }
+  },
+  {
+   "id": "18074145278787905",
+   "caption": "2004년 4월 1일, 서울에서 부산까지 '2시간대' 🚄",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dgmv3DFDsvF/",
+   "timestamp": "2026-12-06T11:28:44+0000",
+   "insights": {
+    "error": "{\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ADkGTwauAroCThH5Dl4i8lc\"}}"
    }
   }
  ]
