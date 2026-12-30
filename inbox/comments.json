@@ -1,7 +1,15 @@
 {
- "fetched_at": "2026-12-30T11:17+09:00",
+ "fetched_at": "2026-12-30T21:21+09:00",
  "account": "chueok.sohwan",
  "posts": [
+  {
+   "media_id": "18111300725457242",
+   "permalink": "https://www.instagram.com/p/Dhki777ERx8/",
+   "timestamp": "2026-12-30T11:28:43+0000",
+   "likes": 0,
+   "comments": 0,
+   "post": "1976년, 우리 손으로 만든 첫 차 🚗"
+  },
   {
    "media_id": "18070343501800208",
    "permalink": "https://www.instagram.com/p/Dhh-PjSjxU1/",
@@ -233,14 +241,6 @@
    "likes": 3,
    "comments": 0,
    "post": "2007년, 우리는 뭘 보고 뭘 샀을까? 📼"
-  },
-  {
-   "media_id": "18137770984742198",
-   "permalink": "https://www.instagram.com/p/DgNP0HEl2E4/",
-   "timestamp": "2026-11-26T13:47:47+0000",
-   "likes": 3,
-   "comments": 0,
-   "post": "2002년 6월, 대한민국 7경기 ⚽"
   }
  ],
  "pending": [],
