@@ -1,7 +1,15 @@
 {
- "fetched_at": "2027-01-01T11:13+09:00",
+ "fetched_at": "2027-01-01T22:15+09:00",
  "account": "chueok.sohwan",
  "posts": [
+  {
+   "media_id": "18345522859279999",
+   "permalink": "https://www.instagram.com/p/DhpshG7jMXa/",
+   "timestamp": "2027-01-01T11:28:37+0000",
+   "likes": 0,
+   "comments": 0,
+   "post": "2001년 3월 29일, 바다 위 공항이 문을 열었다 ✈️"
+  },
   {
    "media_id": "18120578939230929",
    "permalink": "https://www.instagram.com/p/DhnHyGFD3Ps/",
@@ -233,14 +241,6 @@
    "likes": 3,
    "comments": 0,
    "post": "삼성경제연구소가 뽑은 「2008년 10대 히트상품」 10개 📱"
-  },
-  {
-   "media_id": "18139878640727997",
-   "permalink": "https://www.instagram.com/p/DgSJm0HjVQf/",
-   "timestamp": "2026-11-28T11:29:39+0000",
-   "likes": 3,
-   "comments": 0,
-   "post": "2008년 여름, 대한민국 금메달 13개 🥇"
   }
  ],
  "pending": [],
